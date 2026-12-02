@@ -1,6 +1,6 @@
 {
   "pubName": "“Sing Out Joyfully” to Jehovah—Vocals",
-  "lastUpdated": "2026-08-18",
+  "lastUpdated": "2026-11-30",
   "songs": [
     {
       "url": "https://cfp2.jw-cdn.org/a/0d62aa6/1/o/sjjc_E_001.mp3",
@@ -309,12 +309,12 @@
       "bitRate": 256
     },
     {
-      "url": "https://cfp2.jw-cdn.org/a/052afe/1/o/sjjc_E_039.mp3",
+      "url": "https://cfp2.jw-cdn.org/a/052afe/2/o/sjjc_E_039.mp3",
       "filename": "sjjc_E_039.mp3",
       "title": "39. Make a Good Name With God",
-      "size": 4745076,
-      "modifiedDatetime": "2024-01-11 14:56:39",
-      "duration": 148,
+      "size": 4721244,
+      "modifiedDatetime": "2026-11-30 20:31:56",
+      "duration": 147,
       "bitRate": 256
     },
     {
@@ -1236,5 +1236,5 @@
       "bitRate": 256
     }
   ],
-  "refreshedAt": "2026-11-30T19:49:55.278Z"
+  "refreshedAt": "2026-12-02T03:47:24.851Z"
 }
